@@ -1,7 +1,7 @@
 
 import './App.css'
 import BasicButtons from  './coment/maincotext.jsx'
-
+import makh from "./images/makh.jpg";
 function App() {
  
 
@@ -10,7 +10,7 @@ function App() {
 <div
   className="App"
   style={{
-    backgroundImage: "linear-gradient(rgba(0, 0, 0, 0.33), rgba(0, 0, 0, 0.39)), url(/src/images/makh.jpg)",
+    backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.33), rgba(0, 0, 0, 0.39)), url(${makh})`,
     backgroundSize: "cover",
     backgroundPosition: "center",
     backgroundRepeat: "no-repeat",

@@ -15,6 +15,17 @@ import axios from "axios";
 
 import moment from "moment-timezone";
 
+
+
+
+import fajr from "../images/الفجر.png";
+import dhuhr from "../images/الظهر.png";
+import asr from "../images/العصر.png";
+import maghrib from "../images/المغرب.png";
+import isha from "../images/العشاء.png";
+
+
+
 const Item = styled(Paper)(({ theme }) => ({
   padding: theme.spacing(1),
   textAlign: "center",
@@ -248,23 +259,23 @@ export default function BasicButtons() {
           marginRight: "300px",
         }}
       >
-        <Prayer img="/src/images/الفجر.png" name="الفجر" time={timings?.Fajr} />
-        <Prayer
-          img="/src/images/الظهر.png"
-          name="الظهر"
-          time={timings?.Dhuhr}
-        />
-        <Prayer img="/src/images/العصر.png" name="العصر" time={timings?.Asr} />
-        <Prayer
-          img="/src/images/المغرب.png"
-          name="المغرب"
-          time={timings?.Maghrib}
-        />
-        <Prayer
-          img="/src/images/العشاء.png"
-          name="العشاء"
-          time={timings?.Isha}
-        />
+       <Stack
+  direction="row"
+  style={{
+    marginTop: "-20px",
+    maxWidth: "400px",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
+  }}
+>
+  <Prayer img={fajr} name="الفجر" time={timings?.Fajr} />
+  <Prayer img={dhuhr} name="الظهر" time={timings?.Dhuhr} />
+  <Prayer img={asr} name="العصر" time={timings?.Asr} />
+  <Prayer img={maghrib} name="المغرب" time={timings?.Maghrib} />
+  <Prayer img={isha} name="العشاء" time={timings?.Isha} />
+</Stack>
+
         {/*////////////////////////////*/}
       </Stack>
 
@@ -273,7 +284,7 @@ export default function BasicButtons() {
         sx={{
           width: 200,
           position: "absolute",
-          top: "85%",
+          top: "84%",
           right: "41%",
           border: "2px solid #1a5a93",
           borderRadius: "7px",
