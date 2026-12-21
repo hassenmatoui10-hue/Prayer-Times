@@ -20,7 +20,7 @@ export default function Prayer({img, name, time}) {
   image={img}
 />
 
-              <CardContent style={{ display: "flex", alignItems: 'center', justifyContent: 'center', gap: '10px',position: 'relative', top: '-6px', backgroundColor:'black',maxHeight:"20px" }}>
+              <CardContent style={{ display: "flex", alignItems: 'center', justifyContent: 'center', gap: '10px',position: 'relative', backgroundColor:'black',maxHeight:"20px" }}>
                 <h1   style={{position:"relative", top:'-5px',fontSize:"23px"}}>
                  {name}
                 </h1>

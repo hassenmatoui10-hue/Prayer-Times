@@ -248,27 +248,27 @@ export default function BasicButtons() {
       </Box>
 
       {/*////////////////////////////*/}
-      <Stack
-        direction="row"
-        style={{
-          marginTop: "50px",
-          maxWidth: "400px",
-          display: "flex",
-          justifyContent: "center",
-          alignItems: "center",
-          marginRight: "300px",
-        }}
-      >
 <Stack
   direction="row"
   style={{
-    marginTop: "20px",
-    display: "flex",
-    justifyContent: "space-evenly",
-    alignItems: "center",
-    flexWrap: "wrap",
+    marginTop: "35px",
     width: "100%",
+    display: "flex",
+    justifyContent: "center",
+    alignItems: "center",
   }}
+>
+<Stack
+  direction="row"
+style={{
+  display: "flex",
+  justifyContent: "space-evenly",
+  alignItems: "center",
+  flexWrap: "wrap",
+  width: "100%",
+
+  alignSelf: "stretch",
+}}
 >
   <Prayer img={fajr} name="الفجر" time={timings?.Fajr} />
   <Prayer img={dhuhr} name="الظهر" time={timings?.Dhuhr} />
@@ -285,10 +285,11 @@ export default function BasicButtons() {
         sx={{
           width: 200,
           position: "absolute",
-          top: "84%",
+          top: "82%",
           right: "41%",
           border: "2px solid #1a5a93",
           borderRadius: "7px",
+        
         }}
       >
         <InputLabel id="demo-simple-select-label">المدنية</InputLabel>
@@ -298,6 +299,7 @@ export default function BasicButtons() {
             textShadow: "1px 2px 5px black",
             fontSize: "25px",
             fontWeight: "bold",
+           textAlign:"center",
           }}
           labelId="demo-simple-select-label"
           id="demo-simple-select"
