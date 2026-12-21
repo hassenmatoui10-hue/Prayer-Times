@@ -204,7 +204,17 @@ export default function BasicButtons() {
               {moment().format("HH:mm:ss")}
             </div>
           </div>
-        
+        <div
+  style={{
+    position:"absolute",
+    width: "2px",
+    height: "65px",
+    backgroundColor: "white",
+    boxShadow:"2px 5px  5px #444",
+    top:"35px",
+    right:"50%"
+  }}
+/>
           <div
             style={{
               width: "50%",
