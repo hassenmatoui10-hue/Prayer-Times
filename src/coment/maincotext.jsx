@@ -160,12 +160,14 @@ export default function BasicButtons() {
           paddingRight: "16px",
         }}
       >
+
+        {/* timer */}
         <div
           style={{
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
-            marginTop: "30px",
+            marginTop: "35px",
             width: "100%",
           }}
         >
@@ -185,7 +187,7 @@ export default function BasicButtons() {
                 position: "absolute",
                 top: "-40px",
                 left: "100px",
-                fontSize: "30px",
+                fontSize: "32px",
               }}
             >
               {city}
@@ -194,7 +196,7 @@ export default function BasicButtons() {
               style={{
                 color: "#131B2B",
                 flexGrow: "2",
-                fontSize: "40px",
+                fontSize: "50px",
                 backgroundColor: "rgba(0, 0, 0, 0.15)",
                 padding: "8px 10px",
               }}
@@ -202,15 +204,7 @@ export default function BasicButtons() {
               {moment().format("HH:mm:ss")}
             </div>
           </div>
-          <div
-            style={{
-              backgroundColor: "white",
-              boxShadow: "1px 1px 5px #000000",
-              height: "60px",
-              width: "2px",
-              marginTop: "-10px",
-            }}
-          ></div>
+        
           <div
             style={{
               width: "50%",
@@ -227,7 +221,7 @@ export default function BasicButtons() {
                 position: "absolute",
                 top: "-40px",
                 right: "50px",
-                fontSize: "20px",
+                fontSize: "25px",
               }}
             >
               متبقي على صلاة {nextPrayer}
@@ -236,7 +230,7 @@ export default function BasicButtons() {
               style={{
                 color: "#131B2B",
                 flexGrow: "2",
-                fontSize: "40px",
+                fontSize: "50px",
                 backgroundColor: "rgba(0, 0, 0, 0.15)",
                 padding: "8px 10px",
               }}
@@ -245,13 +239,15 @@ export default function BasicButtons() {
             </div>
           </div>
         </div>
+    {/* timer */}
+
       </Box>
 
       {/*////////////////////////////*/}
 <Stack
   direction="row"
   style={{
-    marginTop: "35px",
+    marginTop: "55px",
     width: "100%",
     display: "flex",
     justifyContent: "center",
