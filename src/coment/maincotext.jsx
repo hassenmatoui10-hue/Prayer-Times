@@ -263,7 +263,6 @@ export default function BasicButtons() {
   direction="row"
   style={{
     marginTop: "-20px",
-    maxWidth: "400px",
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
