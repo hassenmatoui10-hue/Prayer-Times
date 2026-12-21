@@ -259,13 +259,15 @@ export default function BasicButtons() {
           marginRight: "300px",
         }}
       >
-       <Stack
+<Stack
   direction="row"
   style={{
-    marginTop: "-20px",
+    marginTop: "20px",
     display: "flex",
-    justifyContent: "center",
+    justifyContent: "space-evenly",
     alignItems: "center",
+    flexWrap: "wrap",
+    width: "100%",
   }}
 >
   <Prayer img={fajr} name="الفجر" time={timings?.Fajr} />

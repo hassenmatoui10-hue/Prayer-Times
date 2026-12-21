@@ -10,15 +10,15 @@ import Box from '@mui/material/Box';
 
 export default function Prayer({img, name, time}) {
   return (
-    <Box  sx={{ flexGrow: 2 }} >
+    <Box  sx={{ flex: "1 1 150px", maxWidth: "clamp(150px, 15vw, 300px)" }} >
      
-          <Card style={{marginRight: "22px"}} sx={{ maxWidth: 180, maxHeight: 185 }}>
+          <Card  sx={{ width: "100%" }}>
             <CardActionArea>
-              <CardMedia
-                component="img"
-                height="140"
-                image={img}
-              />
+             <CardMedia
+  component="img"
+  sx={{ aspectRatio: "1 / 1", height: "auto" }}
+  image={img}
+/>
 
               <CardContent style={{ display: "flex", alignItems: 'center', justifyContent: 'center', gap: '10px',position: 'relative', top: '-6px', backgroundColor:'black',maxHeight:"20px" }}>
                 <h1   style={{position:"relative", top:'-5px',fontSize:"23px"}}>
